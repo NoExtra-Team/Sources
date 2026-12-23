@@ -1,0 +1,56 @@
+  ....  .................................................................  ....
+  :  :  :        __________________            __________________       :  :  :
+  :..:..:       \\                 \          \\                 \      :..:..:
+     :     ______\\________         \___ ______\\___________      \___     :
+  ...:    |               |             |                 /           |    :...
+  :       :               |             |                /            :       :
+  :       .               :             :               '             .       :
+  :      _/(____        _/(            _/(_______      _/(____        _/(____ .
+  .   __\\___   \_   __\\  \/\      __\\   ___   \____\\__    \_   __\\___   \_
+   __/      /    /__/      /  \_ __/       /     __/ ____/     /__/      /    /
+  \\_    _______/_\_     _/   _/_\        /      \_  \       _/_\_     __   _/__
+   /     \        /     __        \____  /       /    \__       /      /        \
+  /      /       /      /         /    \/       /      /       /      /    2o13 /
+_/      /      _/      /         /     /      _/      /      _/      /         /
+\_______       \______/_        /     /       \______/_      \______/_        /
+      /         /    /         / sns /         /    /         /    /         /
+  .   \_______e_\\   \_______x_\\    \_______t_\\   \_______r_\\   \_______a_\\
+  :...    .               ._____________.                _____________.    ....
+     :    |_____________n_|             |_____________o_//                 :   
+  ...:...                                                               ...:...
+  :  :  :          N     O           E     X     T     R     A          :  :  :
+  :..:  :...............................................................:  :..:
+
+
+                Compilation EXTRA >>Volume 10<< in 2020 By NoExtra
+
+
+          -=^=- The best compilation of unseen's Atari ST intro ? -=^=-
+
+
+   No  Name          Group     Title                               [STF|STE]
+   -------------------------------------------------------------------------
+   01  ARCHIVE.PRG   AF        Intro Screen                        |Yes|Yes|
+   02  CD70-V2.PRG   FUZION    Intro Compil CD #70                 |Yes|Yes|
+   03  FACE.PRG      GAMBLERS  Intro Compil CD                     |Yes|Yes|
+   04  FLASH.PRG     FNT       Intro Compil CD #8                  |Yes|Yes|
+   05  GOLD.PRG      FNT       Gold Intro Screen                   |Yes|Yes|
+   06  HUNO.PRG      MJJPROD   Humo Intro Screen                   |Yes|Yes|
+   07  KIKSOFT2.PRG  SIEMENS   DCK Intro Screen for MjjProd        |Yes|Yes|
+   08  KIKSOFT3.PRG  SIEMENS   DCK Intro Screen for MjjProd        |Yes|Yes|
+   09  NASTY_S1.PRG  NASTY     Intro Compil CD "S" #1              |Yes|No |
+   10  REBELS_1.PRG  REBELS    Intro Compil CD #1                  |Yes|Yes|
+   11  STAR.PRG      FNT       Starry Intro                        |Yes|No |
+       
+          Compatible emulators Steem, Steem SSE, Saint and Hatari.
+       
+             About :
+             Menu code......................Atomus
+             Loader code....................Maartau/Zorro 2
+             Gfx............................Mister.A
+             Fonts..........................ripped
+             Music..........................TomChi
+             ASCII Logo.....................Senser/Typhoon
+             Scrolltexts....................Atomus
+       
+       Required configuration : Atari STF or STE with 512 ko of memory.
